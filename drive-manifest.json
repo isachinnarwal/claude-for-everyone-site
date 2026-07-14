@@ -1,0 +1,63 @@
+{
+  "_comment": "Google Drive file-ID map for course materials. Extracted from the shared folder on 2026-07-14. URL patterns: preview iframe = https://drive.google.com/file/d/<id>/preview · open = https://drive.google.com/file/d/<id>/view · direct download = https://drive.google.com/uc?export=download&id=<id> · folder = https://drive.google.com/drive/folders/<id>",
+  "level0": {
+    "root_folder": "12OTCBBc34JwvE_WY-DDbFygcS1_v8_C4",
+    "start_here_pdf": "1iOjSHGjdkgcN_teklcrNAPqXczcWs7IR",
+    "further_reading_pdf": "1QXEqUZyIEdQeje9OLRen43iFHF4j4VH3",
+    "folders": {
+      "readings": "1gZCuo3LKbDToLYMfbXvIMVwBIjA7BdX0",
+      "cards": "1nvcfNumf1r43plbiPFOtbgA-1tyq6wqt",
+      "quiz": "11UMHljA7OHZXtoZlDaK1ZOB-oPepwCuB",
+      "practice": "1jv7ZlvfwZQQYk12Nqv4DMY4lFJdMqog6",
+      "practice_L0.1": "1pwtcPvLgHoEH8QRDan5yqJBI3-LNnwkE",
+      "practice_L0.2": "1AlnCEZjLP64BhfSypky2uQpWnqVKhIsk",
+      "practice_L0.3": "1WzZzWeSmMA2SzaOJvdt3I1porbtgspLR",
+      "practice_L0.4": "1WW7nX71Yr31P85hVN7xPVZNU7biodgTi",
+      "practice_L0.5": "1Laxw4mdUCbVHe3-n7-oh0Ygjuwg3Ew57",
+      "practice_L0.6": "1gPyXTEuMZE_VKAJzwoCa0ANOJ9AV6Flz",
+      "practice_L0.7": "1ROqjh3ZmVA3oN1DfwAgAnm9H9diK1d1F"
+    },
+    "readings": {
+      "L0.1": "1vhH6svzQwvMtCnTvbfI8tmCH3xiQ-AXn",
+      "L0.2": "1TWKoZbPT8NTLpuhSZrj3m2JxccXF6fcm",
+      "L0.3": "1S3PGwb7VRTJHHqcppCXDFEJxT_0opcsV",
+      "L0.4": "1Faa4UqM8GCb-Wfgx9GdGeevJR58JTZY6",
+      "L0.5": "1hA6WpFqfQN1Xt3dtf01qp9-erYBE8Pdo",
+      "L0.6": "1p5EXuN9c3U27JyzD9syFE3j6uXPCb15D",
+      "L0.7": "1LTU-f5eW_ava9hrkArwkyKs7KjmjrL5h"
+    },
+    "cards": {
+      "three_clauses_L0.1": "1l98dp6TEXgmbtXj0_EDm-lkVbr3iTXaw",
+      "brief_checklist_L0.3": "147jxXw1BxUNkbOLnA02ksa1uMTtAJlYd",
+      "build_spec_L0.6": "1iOcfcwY-waDAHQCCulVxC75Q2QTMmICZ",
+      "memory_vs_search_L0.7": "1t_saQ7RZjoN4vNr0HdLrEA0HTRrLhwM4",
+      "self_check_L0.8": "19beIdl2UADsrRbAn2XaLxwpCJWR_iLax"
+    },
+    "quiz": {
+      "questions_pdf": "1A_UK1YX_XNi-2RSAGzbNdcw0XEeAA4dO",
+      "answer_key_pdf": "1s6MX7itYOUAS10DGSGmtzwM-83lqvwWA"
+    },
+    "practice_sheets": {
+      "L0.1": "1fOmvqXElfpJMZfYpIXuGJqn-rkecYnUR",
+      "L0.2": "1RszeJLc1V77npmyS_VvyxKxzKGoXUWT3",
+      "L0.3": "1QA43rIK7lXujK0L_3A-3JzQWoauVlztK",
+      "L0.4": "1_F2gOHnwtb8n5Uy47VF2KE7kuaMf7tYN",
+      "L0.5": "1iRfqDlek5c8uZanXx75Patn_eEa65xS4",
+      "L0.6": "1RgTAr3EYlqyzG1PMduW19IGJY2mArY7L",
+      "L0.7": "1GHfCWDZVBv0G6qh4PjU87jpLj4lI7nac"
+    },
+    "practice_files": {
+      "L0.2_ops_review_notes_raw.txt": "1-yJRGN-jXFB5qtL7aNc_Zi2RXClpSZq2",
+      "L0.4_client_email_trap.txt": "1WUpOSXOv2vwXzCPLdsNnrvEUhW7P6Zi7",
+      "L0.4_feedback_email.txt": "1Ao4f1_FnWDA6j2H7yCtplWfi8zbJrS3q",
+      "L0.4_messy_email_thread.png": "1JHaIPR41PCg0GN3TP5MJPMTaH1Rxv6f2",
+      "L0.4_proposal_current.docx": "1U5ujYEgkCr8BInmY7cFcKajUkPme2PB9",
+      "L0.4_proposal_previous.docx": "16xwKortbTgb_n_68FvTEs_g99WT8Ez4i",
+      "L0.5_ops_review_notes_raw.txt": "1b_-w5yCCS_0XCpCBd_xwzgqNOHg5imAx",
+      "L0.5_saltgrass_sales_18mo.csv": "11lwfWG9Ad9-3StCWcX8XfhLEwOfF_HvX",
+      "L0.6_best_performers.docx": "1de995Zvcu4qgqnSw95YG6Jyw52LKCqnX",
+      "L0.6_client_fact_sheet.docx": "1vGlH-9L0yRkvghWGP2Ln0IpT5HtxGhxl",
+      "L0.6_saltgrass_style_guide.docx": "1Iyj4ZcKAqWPiPUhMdRzA9I6zg_KSi8MY"
+    }
+  }
+}
